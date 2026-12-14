@@ -1,0 +1,6 @@
+dradis-prod.rdatasrv.net
+pvp.net
+rgpub.io
+riotcdn.com
+riotcdn.net
+riotgames.com

@@ -1,0 +1,4 @@
+gog-cdn-lumen.secure2.footprint.net
+gog-statics.com
+gog.com
+gogalaxy.com

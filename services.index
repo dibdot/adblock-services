@@ -1,0 +1,144 @@
+# source: https://github.com/AdguardTeam/HostlistsRegistry (commit 18e437d124d1f01de953cea92c7c353b4b0f6c67)
+# format: id|name|group|count
+4chan|4chan|social_network|3
+500px|500px|social_network|2
+9gag|9GAG|social_network|2
+activision_blizzard|Activision Blizzard|gaming|6
+aliexpress|AliExpress|shopping|4
+amazon|Amazon|shopping|193
+amazon_streaming|Amazon Streaming|streaming|29
+amino|Amino|social_network|1
+apple_streaming|Apple Streaming|streaming|18
+battle_net|Battle.net|gaming|4
+betano|Betano|gambling|7
+betfair|Betfair|gambling|6
+betway|Betway|gambling|16
+bigo_live|Bigo Live|streaming|4
+bilibili|Bilibili|streaming|46
+blaze|Blaze|gambling|4
+blizzard_entertainment|Blizzard Entertainment|gaming|9
+bluesky|Bluesky|social_network|2
+box|Box|hosting|4
+canais_globo|Canais Globo|streaming|3
+chatgpt|ChatGPT|ai|4
+claro|Claro|streaming|22
+claude|Claude|ai|3
+cloudflare|Cloudflare|cdn|30
+clubhouse|Clubhouse|social_network|2
+coolapk|CoolApk|shopping|3
+copilot|Copilot|ai|6
+crunchyroll|Crunchyroll|streaming|2
+dailymotion|Dailymotion|streaming|3
+deepseek|DeepSeek|ai|1
+deezer|Deezer|streaming|2
+directvgo|DirecTV Go|streaming|1
+discord|Discord|social_network|27
+discoveryplus|Discovery+|streaming|2
+disneyplus|Disney+|streaming|8
+dola|Dola|ai|3
+douban|Douban|social_network|3
+dropbox|Dropbox|hosting|22
+ebay|eBay|shopping|318
+electronic_arts|Electronic Arts|gaming|6
+epic_games|Epic Games|gaming|4
+espn|ESPN|streaming|17
+facebook|Facebook|social_network|441
+fdj_united|FDJ United|gambling|28
+fifa|FIFA|streaming|2
+flickr|Flickr|hosting|6
+gemini|Google Gemini|ai|3
+globoplay|Globoplay|streaming|4
+gog|GOG|gaming|4
+grindr|Grindr|dating|2
+grok|Grok|ai|2
+hbomax|HBO Max|streaming|13
+hulu|Hulu|streaming|1
+icloud_private_relay|iCloud Private Relay|privacy|3
+iheartradio|iHeartRadio|streaming|11
+imgur|Imgur|hosting|1
+instagram|Instagram|social_network|72
+io_interactive|IO Interactive|gaming|3
+iqiyi|iQIYI|streaming|8
+kakaotalk|KakaoTalk|messenger|2
+kik|Kik|messenger|1
+kook|KOOK|social_network|2
+lazada|Lazada|shopping|9
+leagueoflegends|League of Legends|gaming|5
+line|LINE|social_network|18
+linkedin|LinkedIn|social_network|16
+lionsgateplus|Lionsgate+|streaming|2
+looke|Looke|streaming|2
+mail_ru|Mail.ru|social_network|3
+manus|Manus|ai|2
+mastodon|Mastodon|social_network|97
+max|MAX|messenger|1
+mercado_libre|Mercado Libre|shopping|20
+meta_ai|Meta AI|ai|3
+microsoft_teams|Microsoft Teams|messenger|3
+minecraft|Minecraft|gaming|6
+nebula|Nebula|streaming|2
+netflix|Netflix|streaming|23
+nintendo|Nintendo|gaming|17
+nvidia|Nvidia|software|10
+odysee|Odysee|social_network|4
+ok|OK.ru|social_network|6
+olvid|Olvid|messenger|2
+onlyfans|OnlyFans|social_network|1
+origin|Origin|gaming|11
+paramountplus|Paramount Plus|streaming|2
+peacock_tv|Peacock TV|streaming|2
+perplexity|Perplexity|ai|1
+pinterest|Pinterest|social_network|49
+playstation|PlayStation|gaming|8
+playstore|Google Play Store|software|3
+plenty_of_fish|Plenty of Fish|dating|1
+plex|Plex|streaming|4
+pluto_tv|Pluto TV|streaming|1
+privacy|Privacy|privacy|1
+proton|Proton|privacy|5
+qq|QQ|streaming|2
+questionai|QuestionAI|ai|2
+qwen|Qwen|ai|2
+rakuten_viki|Rakuten Viki|streaming|3
+reddit|Reddit|social_network|5
+riot_games|Riot Games|gaming|6
+roblox|Roblox|gaming|13
+rockstar_games|Rockstar Games|gaming|2
+samsung_tv_plus|Samsung TV Plus|streaming|4
+shein|Shein|shopping|4
+shell_shockers|Shell Shockers|gaming|76
+shopee|Shopee|shopping|20
+signal|Signal|messenger|2
+skype|Skype|messenger|8
+slack|Slack|messenger|5
+snapchat|Snapchat|social_network|6
+soundcloud|SoundCloud|streaming|2
+spotify|Spotify|streaming|20
+spotify_video|Spotify Video|streaming|6
+steam|Steam|gaming|35
+telegram|Telegram (Web)|messenger|17
+temu|Temu|shopping|3
+tidal|Tidal|streaming|1
+tiktok|TikTok|social_network|35
+tinder|Tinder|dating|3
+tumblr|Tumblr|social_network|1
+twitch|Twitch|streaming|6
+twitter|X (formerly Twitter)|social_network|23
+ubisoft|Ubisoft|gaming|4
+valorant|Valorant|gaming|3
+viber|Viber|messenger|1
+vimeo|Vimeo|streaming|16
+vivo_play|Vivo Play|streaming|3
+vk|VK.com|social_network|20
+voot|Voot|streaming|1
+wargaming|Wargaming|gaming|8
+warnerbrosgames|Warner Bros. Games|gaming|1
+wechat|WeChat|messenger|5
+weibo|Weibo|streaming|7
+whatsapp|WhatsApp|messenger|11
+wizz|Wizz|dating|3
+xboxlive|Xbox Live|gaming|8
+xiaohongshu|Xiaohongshu|shopping|5
+youtube|YouTube|streaming|176
+yy|YY|streaming|1
+zhihu|Zhihu|social_network|2

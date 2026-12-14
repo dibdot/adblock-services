@@ -1,0 +1,3 @@
+teams.cdn.office.net
+teams.live.com
+teams.microsoft.com

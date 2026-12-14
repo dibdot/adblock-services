@@ -1,0 +1,3 @@
+gemini.google
+gemini.google.com
+secgemini.google
