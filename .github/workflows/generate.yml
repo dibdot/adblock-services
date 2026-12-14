@@ -1,0 +1,40 @@
+name: generate service lists
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+
+      - name: fetch upstream
+        run: git clone --depth 1 https://github.com/AdguardTeam/HostlistsRegistry.git upstream
+
+      - name: generate
+        run: |
+          sudo apt-get install -y gawk >/dev/null
+          rev="$(git -C upstream rev-parse HEAD)"
+          AWK=gawk sh ./generate.sh upstream/services . "${rev}" 2> skipped.log
+          rm -rf upstream
+          cat skipped.log
+
+      - name: commit
+        run: |
+          # ignore a pure commit hash change in the index header
+          if git diff --quiet -I '^# source:' -- services services.index && [ -z "$(git status --porcelain -- services)" ]; then
+            echo "no list changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A services services.index skipped.log
+          git commit -m "update service lists"
+          git push
