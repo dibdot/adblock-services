@@ -10,6 +10,14 @@
 ::: epic_games: skipped rule |cdn*-epicgames-*.file.myqcloud.com^
 ::: epic_games: skipped rule |epicgames-download*-*.file.myqcloud.com^
 ::: epic_games: skipped rule |epicgames-download*.akamaized.net^
+::: mastodon: skipped rule ||assets-theblower-au.*.cdn.digitaloceanspaces.com^
+::: mastodon: skipped rule ||caneandable-social.*.cloud.ovh.net^
+::: mastodon: skipped rule ||cdn-theblower-au.*.cdn.digitaloceanspaces.com^
+::: mastodon: skipped rule ||freeatlantis-com.*.cloud.ovh.net^
+::: mastodon: skipped rule ||merveilles.fra*.cdn.digitaloceanspaces.com^
+::: mastodon: skipped rule ||social-coop-media.*.cdn.digitaloceanspaces.com^
+::: mastodon: skipped rule ||stranger-social-bucket.*.linodeobjects.com^
+::: mastodon: skipped rule ||xoxo-media.*.cdn.digitaloceanspaces.com^
 ::: netflix: skipped rule ||dualstack.apiproxy-*.amazonaws.com^
 ::: netflix: skipped rule ||dualstack.ichnaea-web-*.amazonaws.com^
 ::: qq: skipped rule ||qq.com^$denyallow=wx.qq.com|weixin.qq.com

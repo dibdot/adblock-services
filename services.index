@@ -1,4 +1,4 @@
-# source: https://github.com/AdguardTeam/HostlistsRegistry (commit 18e437d124d1f01de953cea92c7c353b4b0f6c67)
+# source: https://github.com/AdguardTeam/HostlistsRegistry (commit d53535e7ca43713dc80ecd3b15f888764ea0c86e)
 # format: id|name|group|count
 4chan|4chan|social_network|3
 500px|500px|social_network|2
@@ -39,12 +39,12 @@ dola|Dola|ai|3
 douban|Douban|social_network|3
 dropbox|Dropbox|hosting|22
 ebay|eBay|shopping|318
-electronic_arts|Electronic Arts|gaming|6
+electronic_arts|Electronic Arts|gaming|8
 epic_games|Epic Games|gaming|4
 espn|ESPN|streaming|17
 facebook|Facebook|social_network|441
 fdj_united|FDJ United|gambling|28
-fifa|FIFA|streaming|2
+fifa|FIFA|streaming|7
 flickr|Flickr|hosting|6
 gemini|Google Gemini|ai|3
 globoplay|Globoplay|streaming|4
@@ -70,7 +70,7 @@ lionsgateplus|Lionsgate+|streaming|2
 looke|Looke|streaming|2
 mail_ru|Mail.ru|social_network|3
 manus|Manus|ai|2
-mastodon|Mastodon|social_network|97
+mastodon|Mastodon|social_network|208
 max|MAX|messenger|1
 mercado_libre|Mercado Libre|shopping|20
 meta_ai|Meta AI|ai|3
