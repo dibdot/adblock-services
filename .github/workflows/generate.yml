@@ -2,7 +2,7 @@ name: generate service lists
 
 on:
   schedule:
-    - cron: "23 3,18 * * *"
+    - cron: "39 4 * * *"
   workflow_dispatch:
 
 permissions:
