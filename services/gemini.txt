@@ -1,3 +1,6 @@
+aistudio.google.com
+antigravity.google
+antigravity.google.com
 gemini.google
 gemini.google.com
 secgemini.google

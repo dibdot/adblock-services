@@ -1,3 +1,5 @@
+google.play
 play-fe.googleapis.com
 play-lh.googleusercontent.com
+play.google.com
 prod-lt-playstoregatewayadapter-pa.googleapis.com

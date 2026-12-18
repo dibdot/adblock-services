@@ -1,4 +1,4 @@
-# source: https://github.com/AdguardTeam/HostlistsRegistry (commit d53535e7ca43713dc80ecd3b15f888764ea0c86e)
+# source: https://github.com/AdguardTeam/HostlistsRegistry (commit a8355566e4eff1744185854394cf0e66c3fdb325)
 # format: id|name|group|count
 4chan|4chan|social_network|3
 500px|500px|social_network|2
@@ -26,7 +26,7 @@ claude|Claude|ai|3
 cloudflare|Cloudflare|cdn|30
 clubhouse|Clubhouse|social_network|2
 coolapk|CoolApk|shopping|3
-copilot|Copilot|ai|6
+copilot|Copilot|ai|7
 crunchyroll|Crunchyroll|streaming|2
 dailymotion|Dailymotion|streaming|3
 deepseek|DeepSeek|ai|1
@@ -34,7 +34,7 @@ deezer|Deezer|streaming|2
 directvgo|DirecTV Go|streaming|1
 discord|Discord|social_network|27
 discoveryplus|Discovery+|streaming|2
-disneyplus|Disney+|streaming|8
+disneyplus|Disney+|streaming|9
 dola|Dola|ai|3
 douban|Douban|social_network|3
 dropbox|Dropbox|hosting|22
@@ -46,7 +46,7 @@ facebook|Facebook|social_network|441
 fdj_united|FDJ United|gambling|28
 fifa|FIFA|streaming|7
 flickr|Flickr|hosting|6
-gemini|Google Gemini|ai|3
+gemini|Google Gemini|ai|6
 globoplay|Globoplay|streaming|4
 gog|GOG|gaming|4
 grindr|Grindr|dating|2
@@ -90,7 +90,7 @@ peacock_tv|Peacock TV|streaming|2
 perplexity|Perplexity|ai|1
 pinterest|Pinterest|social_network|49
 playstation|PlayStation|gaming|8
-playstore|Google Play Store|software|3
+playstore|Google Play Store|software|5
 plenty_of_fish|Plenty of Fish|dating|1
 plex|Plex|streaming|4
 pluto_tv|Pluto TV|streaming|1

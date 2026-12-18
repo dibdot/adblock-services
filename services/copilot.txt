@@ -3,4 +3,5 @@ copilot.cloud.microsoft
 copilot.com
 copilot.microsoft.com
 copilotstudio.microsoft.com
+m365copilotapp.svc.cloud.microsoft
 securitycopilot.microsoft.com
